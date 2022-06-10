@@ -21,10 +21,28 @@
 | `updated_at`   | datetime  | null: false                |
 
 ## `reservations`
-
+| column      | data type | properties         |
+|-------------|-----------|--------------------|
+| `id`          | integer   | null: false        |
+| `hotel_id`    | integer   | null: false, index |
+| `customer_id` | integer   | null: false, index |
+| `checkin`     | datetime  | null: false, index |
+| `checkout`    | datetime  | null: false, index |
+| `room_id`     | integer   | index              |
+| `created_at`  | datetime  | null: false        |
+| `updated_at`  | datetime  | null: false        |
 
 ## `reviews`
-
+| column      | data type | properties         |
+|-------------|-----------|--------------------|
+| `id`          | integer   | null: false        |
+| `hotel_id`    | integer   | null: false, index |
+| `customer_id` | integer   | null: false, index |
+| `rating`      | integer   | null: false        |
+| `title`       | string    | null: false        |
+| `body`        | text      | null: false        |
+| `created_at`  | datetime  | null: false        |
+| `updated_at`  | datetime  | null: false        |
 
 ## `favorites`
 
