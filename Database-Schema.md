@@ -45,4 +45,10 @@
 | `updated_at`  | datetime  | null: false        |
 
 ## `favorites`
-
+| column      | data type | properties         |
+|-------------|-----------|--------------------|
+| `id`          | integer   | null: false        |
+| `hotel_id`    | integer   | null: false, index |
+| `customer_id` | integer   | null: false, index |
+| `created_at`  | datetime  | null: false        |
+| `updated_at`  | datetime  | null: false        |
