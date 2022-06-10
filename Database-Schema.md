@@ -12,13 +12,13 @@
 ## `hotels`
 | column       | data type | properties                 |
 |--------------|-----------|----------------------------|
-| 'id'           | integer   | null: false                |
-| 'name'         | string    | null: false, index, unique |
-| 'email'        | string    | null: false, index, unique |
-| 'phone_number' | string    | null: false, index, unique |
-| 'rooms'        | integer   | null: false                |
-| 'created_at'   | datetime  | null: false                |
-| 'updated_at'   | datetime  | null: false                |
+| `id`           | integer   | null: false                |
+| `name`         | string    | null: false, index, unique |
+| `email`        | string    | null: false, index, unique |
+| `phone_number` | string    | null: false, index, unique |
+| `rooms`        | integer   | null: false                |
+| `created_at`   | datetime  | null: false                |
+| `updated_at`   | datetime  | null: false                |
 
 ## `reservations`
 
