@@ -1,3 +1,4 @@
+```
 {
   entities: {
     hotels: {
@@ -45,3 +46,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
