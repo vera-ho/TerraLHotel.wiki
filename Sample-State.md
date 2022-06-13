@@ -28,6 +28,20 @@
         username: "jane tarzan",
       }
     },
+    reservations: {
+        10: {
+           id: 10,
+           hotelId: 30,
+           roomId: 10,
+        }
+    },
+    reviews: {
+        1: {
+           id: 1,
+           userId: 3,
+           hotelId: 1,
+        }
+    }
     favorites: {
         1: {
            id: 1, 
