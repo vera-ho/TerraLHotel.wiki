@@ -1,4 +1,5 @@
-Welcome to the Terra L'hotel wiki!
+Welcome to the Terra L'hotel wiki! \
+[TBD](https://github.com/vh71886/TerraLHotel)
 
 Please see the following design documents:
 
