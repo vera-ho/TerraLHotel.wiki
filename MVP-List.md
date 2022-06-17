@@ -4,7 +4,7 @@ Terra L'hotel is a clone of the true Tablet Hotels website.
 The clone will have the following minimum viable products (MVPs):
 
 ### 1. Host on Heroku - 1 day
-### 2. New account creation, login, and guest/demo login feature - 1 day
+### 2. Account creation, login/logout, and guest/demo login feature - 1 day
 * Users can create a new account 
 * Users can login (i.e. using a demo account)
 * Users who are logged in will have member features available to them
