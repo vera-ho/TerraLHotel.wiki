@@ -8,11 +8,14 @@ The clone will have the following minimum viable products (MVPs):
 * Users can create a new account 
 * Users can login (i.e. using a demo account)
 * Users who are logged in will have member features available to them
-### 3. Create reservations - 2 days
+### 3. Hotel details page - 2 days
+* Show user the hotel description
+* Show user the hotel room types and details
+* Users can favorite the hotel
+* Users can read hotel review
+* Users can see hotel location on Google Maps
+### 4. Create reservations - 2 days
 * Users will be able to make 'reservations' using the hotel listings
-### 4. Favorite hotel listings - 2 days
-* Users will be able to 'favorite' a listing
-* Favorite listings can be displayed in a separate 'favorites' page
 ### 5. Write reviews - 2 days
 * Users will be able to write reviews for previously booked hotels
 ### 6. Search for hotel listings - 3 days
