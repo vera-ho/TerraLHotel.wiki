@@ -1,9 +1,9 @@
-Welcome to the TableauTel wiki!
+Welcome to the Terra L'hotel wiki!
 
 Please see the following design documents:
 
-+ [MVP List](https://github.com/vh71886/tablet-hotels/wiki/MVP-List)
-+ [Schema](https://github.com/vh71886/tablet-hotels/wiki/Schema)
-+ [Sample State](https://github.com/vh71886/tablet-hotels/wiki/Sample-State)
-+ [Frontend Routes](https://github.com/vh71886/tablet-hotels/wiki/Frontend-Routes)
-+ [Backend Routes](https://github.com/vh71886/tablet-hotels/wiki/Backend-Routes)
++ [MVP List](https://github.com/vh71886/terralhotel/wiki/MVP-List)
++ [Schema](https://github.com/vh71886/terralhotel/wiki/Schema)
++ [Sample State](https://github.com/vh71886/terralhotel/wiki/Sample-State)
++ [Frontend Routes](https://github.com/vh71886/terralhotel/wiki/Frontend-Routes)
++ [Backend Routes](https://github.com/vh71886/terralhotel/wiki/Backend-Routes)
