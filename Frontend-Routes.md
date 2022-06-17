@@ -5,8 +5,16 @@
 * `/signup`
    - `SessionForm`
 * `/account`
-   - `Account Details`
-   - `Reservations`
+   - `AccountIndex`
+     - `AccountIndexItem`
+   - `ReservationIndex`
+     - `ReservationIndexItem`
 * `account/reviews`
+   - `ReviewIndex`
+     - `ReviewIndexItem`
 * `/:hotelname`
+   - `RoomIndex`
+     - `RoomIndexItem`
 * `/:query`
+   - `SearchIndex`
+     - `SearchIndexItem`
