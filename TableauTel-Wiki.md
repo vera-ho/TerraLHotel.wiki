@@ -1,4 +1,4 @@
-Welcome to the tablet-hotels wiki!
+Welcome to the TableauTel wiki!
 
 Please see the following design documents:
 
