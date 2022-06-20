@@ -5,14 +5,17 @@
 * `/register`
    - `SessionForm`
 * `/account`
-   - `AccountIndex`
-     - `AccountIndexItem`
+   - `AccountNavigation`
+   - `AccountProfile`
+     - `AccountInformation`
+     - `UpdatePassword`
+* `/account/stays`
    - `ReservationIndex`
      - `ReservationIndexItem`
 * `account/reviews`
    - `ReviewIndex`
      - `ReviewIndexItem`
-* `/:hotelname`
+* `/:city/:hotelname`
    - `RoomIndex`
      - `RoomIndexItem`
 * `/:query`
