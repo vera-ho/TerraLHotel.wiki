@@ -1,8 +1,8 @@
 * `/`
    - `Search`
-* `/login`
+* `/signin`
    - `SessionForm`
-* `/signup`
+* `/register`
    - `SessionForm`
 * `/account`
    - `AccountIndex`
