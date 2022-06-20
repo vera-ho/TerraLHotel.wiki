@@ -19,11 +19,14 @@
 | `id`           | integer   | null: false                |
 | `name`         | string    | null: false, index, unique |
 | `email`        | string    | null: false, index, unique |
-| `phone_number` | string    | null: false, index, unique |
+| `phone_number` | string    | null: false, unique        |
+| `country`      | string    | null: false, index         |
+| `city`         | string    | null: false, index         |
+| `address`      | string    | null: false                |
 | `rooms`        | integer   | null: false                |
 | `created_at`   | datetime  | null: false                |
 | `updated_at`   | datetime  | null: false                |
-* index on `name`, `email` and `phone_number`
+* index on `name`, `email`, `country`, and `city`
 * foreign key: `has_many reservations`
 * foreign key: `has_many reviews`
 * foreign key: `has_many favorites`
