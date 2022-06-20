@@ -1,5 +1,5 @@
 Welcome to the Terra l'Hotel Wiki! \
-[Live Link: TBD](https://github.com/vh71886/TerraLHotel)
+Live Link: [Terra l'Hotel](https://terralhotel.herokuapp.com/)
 
 Please see the following design documents:
 
