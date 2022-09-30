@@ -1,7 +1,7 @@
 # MVP List
 
-Terra l'Hotel is a clone of the true Tablet Hotels website. 
-The clone will have the following minimum viable products (MVPs):
+Terra l'Hotel is a clone of the [Tablet Hotels](https://www.tablethotels.com/) website. 
+This pixel perfect clone will have the following minimum viable products (MVPs):
 
 ### 1. Host on Heroku - 1 day
 ### 2. Account creation, login/logout, and guest/demo login feature - 1 day
